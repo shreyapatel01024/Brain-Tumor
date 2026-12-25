@@ -1,0 +1,10 @@
+split,tumor_type,slices,patients
+test,glioma,7,1
+test,meningioma,122,12
+test,pituitary,3,1
+train,glioma,41,5
+train,meningioma,479,55
+train,pituitary,1,1
+val,glioma,6,1
+val,meningioma,104,12
+val,pituitary,3,1

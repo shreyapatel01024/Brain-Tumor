@@ -1,0 +1,13 @@
+split,tumor_type,slices
+test,glioma,253
+test,meningioma,303
+test,no_tumor,139
+test,pituitary,300
+train,glioma,975
+train,meningioma,1114
+train,no_tumor,899
+train,pituitary,1224
+val,glioma,172
+val,meningioma,196
+val,no_tumor,159
+val,pituitary,216
